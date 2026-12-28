@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ningning Xu | Computer Vision and Machine Learning</title>
   <meta name="description" content="Ningning Xu is a PhD candidate at the University of Georgia researching image restoration, efficient vision models, and transportation perception. Expected graduation May 2027.">
-  <meta name="theme-color" content="#f7f8f4">
+  <meta name="theme-color" content="#f7f4ed">
   <link rel="canonical" href="https://xcomedian.github.io/NickComedian/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ningning Xu | Computer Vision and Machine Learning">
@@ -15,78 +15,453 @@
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="images/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/portfolio.css">
-  <script src="assets/js/portfolio.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('nick-portfolio-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#151719' : '#f7f4ed');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=8">
+  <script src="assets/js/portfolio.js?v=8" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Ningning Xu","alternateName":"Nick","url":"https://xcomedian.github.io/NickComedian/","image":"https://xcomedian.github.io/NickComedian/images/android-chrome-512x512.png","email":"mailto:Ningning.Xu@uga.edu","jobTitle":"PhD candidate in Engineering","affiliation":{"@type":"CollegeOrUniversity","name":"University of Georgia"},"sameAs":["https://github.com/XComedian","https://scholar.google.com/citations?user=yEIAZ4AAAAAJ&hl=en","https://www.linkedin.com/in/ningning-xu-b66840292/"]}
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="nav-shell">
-      <a class="brand" href="#home" aria-label="Ningning Xu home"><span class="monogram" aria-hidden="true">NX</span><span>Ningning Xu<span class="brand-nick"> / Nick</span></span></a>
-      <button class="menu-toggle" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false" hidden><span></span><span></span></button>
-      <nav id="site-nav" aria-label="Main navigation">
-        <a href="#research">Research</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#about">About</a><a class="nav-contact" href="mailto:Ningning.Xu@uga.edu">Get in touch <span aria-hidden="true">↗</span></a>
-      </nav>
+
+  <div class="scroll-mount">
+    <div class="scroll-rod scroll-rod-top" aria-hidden="true"></div>
+    <div class="scroll-canvas">
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="#home" aria-label="Ningning Xu home">
+          <span class="monogram" aria-hidden="true">寧</span>
+          <span class="brand-name">Ningning Xu<span class="brand-nick"> / Nick</span></span>
+        </a>
+        <div class="header-controls">
+          <nav id="site-nav" aria-label="Main navigation">
+            <a href="#research" data-ink-ripple>Research</a>
+            <a href="#experience" data-ink-ripple>Experience</a>
+            <a href="#publications" data-ink-ripple>Publications</a>
+            <a href="#about" data-ink-ripple>About</a>
+            <a class="nav-contact" href="mailto:Ningning.Xu@uga.edu" data-ink-ripple>Get in touch <span aria-hidden="true">↗</span></a>
+          </nav>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle light / dark theme" data-ink-ripple>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2"/>
+              <path d="M12 3.2v2.2M12 18.6v2.2M3.2 12h2.2M18.6 12h2.2M5.8 5.8l1.6 1.6M16.6 16.6l1.6 1.6M18.2 5.8l-1.6 1.6M7.4 16.6l-1.6 1.6"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10z"/>
+            </svg>
+          </button>
+          <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false" hidden>
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="hero-stage">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <section class="hero container" id="home" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> PhD candidate · University of Georgia</p>
+            <h1 id="hero-title">Ningning Xu<span class="name-note">You can call me Nick.</span></h1>
+            <p class="hero-statement">Building vision models for<br class="desktop-break"> challenging real-world conditions.</p>
+            <p class="hero-description">I work on image restoration and efficient deep learning for transportation perception. My background in statistics shapes how I design experiments, evaluate models, and interpret their limitations.</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="files/Ningning_Xu_CV.pdf" target="_blank" rel="noopener" data-ink-ripple>View CV <span aria-hidden="true">↗</span><span class="sr-only"> PDF opens in a new tab</span></a>
+              <a class="text-link" href="#research" data-ink-ripple>Explore my research <span aria-hidden="true">↓</span></a>
+            </div>
+            <p class="availability"><span class="status-dot" aria-hidden="true"></span> Expected graduation <strong>May 2027</strong><span class="availability-divider" aria-hidden="true">/</span> Open to industry opportunities</p>
+          </div>
+          <aside class="profile-aside" aria-label="Profile and professional links">
+            <div class="portrait-wrap">
+              <div class="portrait-ring">
+                <img class="portrait" src="images/android-chrome-512x512.png" alt="Illustrated portrait of Nick with a black cat" width="512" height="512" fetchpriority="high">
+              </div>
+              <span class="portrait-label">Ningning Xu · University of Georgia</span>
+            </div>
+            <div class="profile-location"><span class="location-mark" aria-hidden="true">⌖</span> Athens, Georgia</div>
+            <div class="social-links">
+              <a href="https://scholar.google.com/citations?user=yEIAZ4AAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/XComedian" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://www.linkedin.com/in/ningning-xu-b66840292/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+            </div>
+          </aside>
+        </section>
+      </div>
+
+      <div class="research-band ink-section section-plum" id="research">
+        <section class="container section" aria-labelledby="research-title" data-reveal>
+          <div class="section-top">
+            <p class="eyebrow">01 / Research</p>
+            <p class="section-aside">From visual data to evaluated models</p>
+          </div>
+          <div class="section-heading">
+            <h2 id="research-title">Research and projects</h2>
+            <p>I study how vision systems behave under adverse weather, darkness, and constraints on computation.</p>
+          </div>
+          <div class="research-carousel-bar">
+            <span class="research-swipe-hint">Scroll or swipe horizontally · 4 projects</span>
+            <div class="research-carousel-controls" aria-label="Scroll research projects">
+              <button type="button" class="carousel-btn" data-carousel-prev aria-label="Previous project">←</button>
+              <button type="button" class="carousel-btn" data-carousel-next aria-label="Next project">→</button>
+            </div>
+          </div>
+          <div class="research-grid" id="research-track" tabindex="0" aria-label="Research projects horizontal list">
+            <article class="research-card">
+              <div class="project-visual restoration-visual">
+                <img src="images/derain_project/Graphic_Abstract.png" alt="Architecture diagram of the geometry and depth guided image deraining method" width="900" height="500" loading="lazy">
+              </div>
+              <div class="project-copy">
+                <p class="project-label">01.1 / Image restoration</p>
+                <h3>Recovering useful visual information</h3>
+                <p>Geometry and depth cues for robust image deraining, alongside ongoing research into restoration across weather and lighting conditions.</p>
+                <details>
+                  <summary>My contribution <span aria-hidden="true">+</span></summary>
+                  <p>Led software, formal analysis, data curation, and original drafting for the published deraining study, with shared methodological contributions.</p>
+                </details>
+                <a class="project-link" href="https://doi.org/10.3390/computers14010011" target="_blank" rel="noopener">Read the published work <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="research-card">
+              <div class="project-visual evaluation-visual" role="img" aria-label="Evaluation workflow from visual input through detection and C-V2X latent prediction to safety screening">
+                <div class="eval-top">
+                  <span>COOPERATIVE ROAD PERCEPTION</span>
+                  <span class="eval-status">Real C-V2X &amp; field tests</span>
+                </div>
+                <div class="eval-flow">
+                  <span>Visual &amp; C-V2X input</span>
+                  <i aria-hidden="true">↓</i>
+                  <div><b>Detection</b><b>Latent Pred.</b></div>
+                  <i aria-hidden="true">↓</i>
+                  <span>Safety screening</span>
+                </div>
+                <div class="eval-bottom">
+                  <span>Freshness-aware V2X</span>
+                  <span>Error analysis</span>
+                </div>
+              </div>
+              <div class="project-copy">
+                <p class="project-label">01.2 / Cooperative perception</p>
+                <h3>Understanding hazards and model limits</h3>
+                <p>Cooperative vehicle–roadside hazard perception and closed-loop latent prediction over real C-V2X links, with evaluation across scenes and operating conditions.</p>
+                <details>
+                  <summary>My contribution <span aria-hidden="true">+</span></summary>
+                  <p>Developed efficient detection models, contributed to data collection and experimental analysis, debugged C-V2X communications during North Carolina field tests and UGA prototype tests, and co-authored the 2026 C-V2X preprint.</p>
+                </details>
+                <div class="project-links">
+                  <a href="https://arxiv.org/abs/2611.36561" target="_blank" rel="noopener">C-V2X Preprint <span aria-hidden="true">↗</span></a>
+                  <a href="#experience">Research experience <span aria-hidden="true">↓</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="research-card">
+              <div class="project-visual traffic-visual">
+                <img src="images/VISTA/VISTA.png" alt="VISTA framework for traffic video interpretation and risk inference" width="900" height="500" loading="lazy">
+              </div>
+              <div class="project-copy">
+                <p class="project-label">01.3 / Multimodal &amp; LLM reasoning</p>
+                <h3>Traffic scenes and reliable reasoning</h3>
+                <p>Multi-agent traffic video reasoning (VISTA &amp; SMART-VIEW), pattern-aware tool-integrated reasoning, and reliability analysis for LLM-based systems.</p>
+                <details>
+                  <summary>My contribution <span aria-hidden="true">+</span></summary>
+                  <p>Contributed to data processing, analysis, and writing for VISTA and SMART-VIEW; led pattern-aware tool-use reasoning (NeurIPS MATH-AI) and co-authored a 2026 study on LLM compiler optimization reliability.</p>
+                </details>
+                <a class="project-link" href="https://doi.org/10.3390/computers14110490" target="_blank" rel="noopener">Read the published work <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="research-card">
+              <div class="project-visual evaluation-visual" role="img" aria-label="Edge-AI wildlife detection and geometry-anchored ranging pipeline for rural collision mitigation">
+                <div class="eval-top">
+                  <span>CR2C2 PROJECT R2-7</span>
+                  <span class="eval-status">UGA · Clemson · NPCA</span>
+                </div>
+                <div class="eval-flow">
+                  <span>Optical · Thermal · LiDAR</span>
+                  <i aria-hidden="true">↓</i>
+                  <div><b>YOLO</b><b>HeightNet (0.59M)</b></div>
+                  <i aria-hidden="true">↓</i>
+                  <span>Stopping-distance advisory</span>
+                </div>
+                <div class="eval-bottom">
+                  <span>Monte Carlo screening</span>
+                  <span>I-40 Pigeon River Gorge</span>
+                </div>
+              </div>
+              <div class="project-copy">
+                <p class="project-label">01.4 / Wildlife collision mitigation</p>
+                <h3>Edge-AI wildlife detection &amp; ranging</h3>
+                <p>Lightweight nighttime deer detection, geometry-anchored ranging (HeightNet), and multi-sensor roadside driver advisory for high-risk rural corridors.</p>
+                <details>
+                  <summary>My contribution <span aria-hidden="true">+</span></summary>
+                  <p>Presented the 2027 CR2C2 poster on Edge-AI wildlife detection and ranging (YOLO + 0.59M HeightNet + Monte Carlo stopping-distance screening) and contribute to the U.S. DOT–funded CR2C2 Project R2-7.</p>
+                </details>
+                <div class="project-links">
+                  <a href="https://www.cr2c2.com/technology-transfer-and-collaboration/annual-regional-conferences/southeastannual-2027/cr2c2po9-2027" target="_blank" rel="noopener">CR2C2 Poster <span aria-hidden="true">↗</span></a>
+                  <a href="https://www.cr2c2.com/research/major-research-initiatives/mri-2/project-r2-7" target="_blank" rel="noopener">Project R2-7 <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <section class="experience-band ink-section section-orchid" id="experience" aria-labelledby="experience-title" data-reveal>
+        <div class="container section experience-section">
+        <div class="section-top">
+          <p class="eyebrow">02 / Experience</p>
+          <a class="text-link" href="files/Ningning_Xu_CV.pdf" target="_blank" rel="noopener">Full CV <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="section-heading">
+          <h2 id="experience-title">Research meets engineering</h2>
+          <p>Experience developing research methods, building applications, and testing systems with engineering teams.</p>
+        </div>
+        <div class="experience-list">
+          <article class="experience-row experience-current">
+            <div class="experience-date">2023 — present<span class="experience-type">Doctoral research</span></div>
+            <div class="experience-description">
+              <div class="experience-role">
+                <h3>University of Georgia</h3>
+                <span class="organization-note">College of Engineering</span>
+              </div>
+              <p class="position">PhD Researcher · Advisor Jidong Yang</p>
+              <p>Image restoration, efficient vision models, and road hazard perception. Led collaborative restoration studies and contributed detection algorithms, experimental analysis, and V2X debugging to transportation research.</p>
+              <p class="experience-note">Also participated as a student researcher in a faculty-led UGA–Astec silo-inspection collaboration, August–December 2024.</p>
+            </div>
+          </article>
+
+          <article class="experience-row">
+            <div class="experience-date">May — August 2026<span class="experience-type">Industry internship</span></div>
+            <div class="experience-description">
+              <div class="experience-role">
+                <h3>Astec Digital</h3>
+                <span class="organization-note">ATG team</span>
+              </div>
+              <p class="position">Computer Vision Engineer Intern</p>
+              <p>Developed truck and truck-bed detection and segmentation components for loading-area monitoring. Built two SiloBot web applications for inspection-image and video processing, question answering, and report preparation.</p>
+              <p class="experience-note">Development completed through internal testing.</p>
+            </div>
+          </article>
+
+          <article class="experience-row">
+            <div class="experience-date">August 2021 — July 2023<span class="experience-type">Engineering</span></div>
+            <div class="experience-description">
+              <div class="experience-role">
+                <h3>Huawei</h3>
+                <span class="organization-note">AR-HUD testing</span>
+              </div>
+              <p class="position">Test Engineer</p>
+              <p>Developed a Python framework for automated AR-HUD image-quality testing and collaborated with hardware engineers on vehicle integration and validation. Shared testing procedures through internal technical articles and training videos.</p>
+            </div>
+          </article>
+        </div>
+        </div>
+      </section>
+
+      <section class="publications-band ink-section section-bamboo" id="publications" aria-labelledby="publications-title" data-reveal>
+        <div class="container section publications-section">
+        <div class="section-top">
+          <p class="eyebrow">03 / Publications</p>
+          <a class="text-link" href="https://scholar.google.com/citations?user=yEIAZ4AAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="section-heading">
+          <h2 id="publications-title">Published work</h2>
+          <p>Journal articles, conference and workshop papers, and recent preprints. <span class="contribution-note">* Equal contribution where indicated.</span></p>
+        </div>
+        <div class="publication-tools" hidden>
+          <div class="publication-filters" role="group" aria-label="Filter publications by topic">
+            <button type="button" data-filter="all" aria-pressed="true" data-ink-ripple>All work</button>
+            <button type="button" data-filter="vision" aria-pressed="false" data-ink-ripple>Computer vision</button>
+            <button type="button" data-filter="reasoning" aria-pressed="false" data-ink-ripple>Reasoning</button>
+            <button type="button" data-filter="statistics" aria-pressed="false" data-ink-ripple>Statistics</button>
+          </div>
+          <p class="publication-count" aria-live="polite">8 publications</p>
+        </div>
+        <div class="publication-list">
+          <article class="publication" data-topics="reasoning">
+            <div class="publication-index">01</div>
+            <div class="publication-content">
+              <p class="venue">arXiv Preprint <span>2026 · Preprint</span></p>
+              <h3><a href="https://arxiv.org/abs/2612.19294" target="_blank" rel="noopener">Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study</a></h3>
+              <p class="authors">Boyang Yi, <strong>Ningning Xu</strong></p>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2612.19294" target="_blank" rel="noopener">arXiv ↗</a>
+              </div>
+            </div>
+            <span class="publication-year" aria-hidden="true">2026</span>
+          </article>
+
+          <article class="publication" data-topics="vision">
+            <div class="publication-index">02</div>
+            <div class="publication-content">
+              <p class="venue">arXiv Preprint <span>2026 · Preprint</span></p>
+              <h3><a href="https://arxiv.org/abs/2611.36561" target="_blank" rel="noopener">Fresh, Not Full: Closed-Loop Latent Prediction for Cooperative Perception over Real C-V2X Links</a></h3>
+              <p class="authors">Yunxiang Yang, <strong>Ningning Xu</strong>, Jidong J. Yang</p>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2611.36561" target="_blank" rel="noopener">arXiv ↗</a>
+              </div>
+            </div>
+            <span class="publication-year" aria-hidden="true">2026</span>
+          </article>
+
+          <article class="publication" data-topics="vision reasoning">
+            <div class="publication-index">03</div>
+            <div class="publication-content">
+              <p class="venue">Applied Computing and Intelligence <span>2025 · Journal</span></p>
+              <h3><a href="https://doi.org/10.3934/aci.2025018" target="_blank" rel="noopener">Multi-agent visual-language reasoning for comprehensive highway scene understanding</a></h3>
+              <p class="authors">Yunxiang Yang, <strong>Ningning Xu</strong>, Jidong J. Yang</p>
+              <div class="paper-links">
+                <a href="https://doi.org/10.3934/aci.2025018" target="_blank" rel="noopener">Paper ↗</a>
+                <a href="https://arxiv.org/abs/2508.17205" target="_blank" rel="noopener">Preprint ↗</a>
+                <a href="https://github.com/SMIL-AI/SMART-VIEW" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+            <span class="publication-year" aria-hidden="true">2025</span>
+          </article>
+
+          <article class="publication" data-topics="vision reasoning">
+            <div class="publication-index">04</div>
+            <div class="publication-content">
+              <p class="venue">Computers <span>2025 · Journal</span></p>
+              <h3><a href="https://doi.org/10.3390/computers14110490" target="_blank" rel="noopener">Structured Prompting and Collaborative Multi-Agent Knowledge Distillation for Traffic Video Interpretation and Risk Inference</a></h3>
+              <p class="authors">Yunxiang Yang, <strong>Ningning Xu</strong>, Jidong J. Yang</p>
+              <div class="paper-links">
+                <a href="https://doi.org/10.3390/computers14110490" target="_blank" rel="noopener">Paper ↗</a>
+                <a href="https://github.com/XComedian/VISTA" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+            <span class="publication-year" aria-hidden="true">2025</span>
+          </article>
+
+          <article class="publication" data-topics="vision">
+            <div class="publication-index">05</div>
+            <div class="publication-content">
+              <p class="venue">IEEE ICRA <span>2025 · Conference proceedings</span></p>
+              <h3><a href="https://doi.org/10.1109/ICRA55743.2025.11127429" target="_blank" rel="noopener">Depth Estimation Based on 3D Gaussian Splatting Siamese Defocus</a></h3>
+              <p class="authors">Jinchang Zhang*, <strong>Ningning Xu*</strong>, Hao Zhang, Guoyu Lu</p>
+              <div class="paper-links">
+                <a href="https://doi.org/10.1109/ICRA55743.2025.11127429" target="_blank" rel="noopener">Paper ↗</a>
+                <a href="https://arxiv.org/abs/2409.12323" target="_blank" rel="noopener">Preprint ↗</a>
+              </div>
+            </div>
+            <span class="publication-year" aria-hidden="true">2025</span>
+          </article>
+
+          <article class="publication" data-topics="vision">
+            <div class="publication-index">06</div>
+            <div class="publication-content">
+              <p class="venue">Computers <span>2025 · Journal</span></p>
+              <h3><a href="https://doi.org/10.3390/computers14010011" target="_blank" rel="noopener">Leveraging Scene Geometry and Depth Information for Robust Image Deraining</a></h3>
+              <p class="authors"><strong>Ningning Xu</strong>, Jidong J. Yang</p>
+              <div class="paper-links">
+                <a href="https://doi.org/10.3390/computers14010011" target="_blank" rel="noopener">Paper ↗</a>
+                <a href="https://github.com/XComedian/DerainDepth" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+            <span class="publication-year" aria-hidden="true">2025</span>
+          </article>
+
+          <article class="publication" data-topics="reasoning">
+            <div class="publication-index">07</div>
+            <div class="publication-content">
+              <p class="venue">NeurIPS MATH-AI Workshop <span>2025 · Workshop</span></p>
+              <h3><a href="https://openreview.net/forum?id=R3rTyISf0v" target="_blank" rel="noopener">Learning How to Use Tools, Not Just When: Pattern-Aware Tool-Integrated Reasoning</a></h3>
+              <p class="authors"><strong>Ningning Xu</strong>, Yuxuan Jiang, Shubhashis Roy Dipta, Hengyuan Zhang</p>
+              <div class="paper-links">
+                <a href="https://openreview.net/forum?id=R3rTyISf0v" target="_blank" rel="noopener">Workshop paper ↗</a>
+                <a href="https://arxiv.org/abs/2509.23292" target="_blank" rel="noopener">arXiv ↗</a>
+              </div>
+            </div>
+            <span class="publication-year" aria-hidden="true">2025</span>
+          </article>
+
+          <article class="publication" data-topics="statistics">
+            <div class="publication-index">08</div>
+            <div class="publication-content">
+              <p class="venue">Frontiers in Psychology <span>2021 · Journal</span></p>
+              <h3><a href="https://doi.org/10.3389/fpsyg.2021.628607" target="_blank" rel="noopener">Remedial Teaching and Learning From a Cognitive Diagnostic Model Perspective: Taking the Data Distribution Characteristics as an Example</a></h3>
+              <p class="authors">He Ren, <strong>Ningning Xu</strong>, Yuxiang Lin, Shumei Zhang, Tao Yang</p>
+              <div class="paper-links">
+                <a href="https://doi.org/10.3389/fpsyg.2021.628607" target="_blank" rel="noopener">Paper ↗</a>
+              </div>
+            </div>
+            <span class="publication-year" aria-hidden="true">2021</span>
+          </article>
+        </div>
+        </div>
+      </section>
+
+      <div class="about-band ink-section section-chrysanthemum" id="about">
+        <section class="container section about-section" aria-labelledby="about-title" data-reveal>
+          <div>
+            <p class="eyebrow">04 / Background</p>
+            <h2 id="about-title">A foundation in statistics.<br>A focus on vision.</h2>
+            <p class="about-copy">I’m a PhD candidate in Engineering at the University of Georgia, advised by <a href="https://smil.engr.uga.edu/" target="_blank" rel="noopener">Jidong Yang</a>. Before UGA, I studied statistics at Beijing Normal University, where I earned my bachelor’s and master’s degrees under Junlong Zhao.</p>
+            <p class="about-copy">I’m interested in industry roles in machine learning, computer vision, and data science after my expected graduation in May 2027.</p>
+            <div class="skill-list" aria-label="Technical skills">
+              <span>Python</span><span>PyTorch</span><span>NumPy</span><span>pandas</span><span>SQL</span><span>R</span>
+            </div>
+            <p class="personal-note">Away from research, you’ll often find me on a basketball court.</p>
+          </div>
+          <div class="education-list">
+            <h3>Education</h3>
+            <div class="education-item">
+              <span class="education-date">2023 — 2027 expected</span>
+              <h4>University of Georgia</h4>
+              <p>PhD in Engineering</p>
+              <span>College of Engineering</span>
+            </div>
+            <div class="education-item">
+              <span class="education-date">2019 — 2021</span>
+              <h4>Beijing Normal University</h4>
+              <p>Master of Applied Statistics</p>
+              <span>School of Statistics</span>
+            </div>
+            <div class="education-item">
+              <span class="education-date">2015 — 2019</span>
+              <h4>Beijing Normal University</h4>
+              <p>BS in Statistics</p>
+              <span>School of Statistics</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="contact-stage" data-reveal>
+        <div class="contact-backdrop" aria-hidden="true"></div>
+        <section class="container contact-section" aria-labelledby="contact-title">
+          <div>
+            <p class="eyebrow">Let’s connect</p>
+            <h2 id="contact-title">Have a research problem<br>or an opportunity in mind?</h2>
+          </div>
+          <a class="contact-email" href="mailto:Ningning.Xu@uga.edu" data-ink-ripple>Ningning.Xu@uga.edu <span aria-hidden="true">↗</span></a>
+        </section>
+
+        <footer class="container site-footer">
+          <p>© 2026 Ningning Xu<span>Last updated December 2026</span></p>
+          <a href="#home">Back to top ↑</a>
+        </footer>
+      </div>
+    </main>
     </div>
-  </header>
-
-  <main id="main">
-    <section class="hero container" id="home" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> PhD candidate · University of Georgia</p>
-        <h1 id="hero-title">Ningning Xu<span class="name-note">You can call me Nick.</span></h1>
-        <p class="hero-statement">Building vision models for<br class="desktop-break"> challenging real-world conditions.</p>
-        <p class="hero-description">I work on image restoration and efficient deep learning for transportation perception. My background in statistics shapes how I design experiments, evaluate models, and interpret their limitations.</p>
-        <div class="hero-actions"><a class="button button-dark" href="files/Ningning_Xu_CV.pdf" target="_blank" rel="noopener">View CV <span aria-hidden="true">↗</span><span class="sr-only"> PDF opens in a new tab</span></a><a class="text-link" href="#research">Explore my research <span aria-hidden="true">↓</span></a></div>
-        <p class="availability"><span class="status-dot" aria-hidden="true"></span> Expected graduation <strong>May 2027</strong><span class="availability-divider" aria-hidden="true">/</span> Open to industry opportunities</p>
-      </div>
-      <aside class="profile-aside" aria-label="Profile and professional links">
-        <div class="portrait-wrap"><img class="portrait" src="images/android-chrome-512x512.png" alt="Illustrated portrait of Nick with a black cat" width="512" height="512" fetchpriority="high"><span class="portrait-label">Ningning Xu · University of Georgia</span></div>
-        <div class="profile-location"><span class="location-mark" aria-hidden="true">⌖</span> Athens, Georgia</div>
-        <div class="social-links"><a href="https://scholar.google.com/citations?user=yEIAZ4AAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar <span aria-hidden="true">↗</span></a><a href="https://github.com/XComedian" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/ningning-xu-b66840292/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></div>
-      </aside>
-    </section>
-
-    <div class="research-band" id="research"><section class="container section" aria-labelledby="research-title">
-      <div class="section-top"><p class="eyebrow">01 / Research</p><p class="section-aside">From visual data to evaluated models</p></div>
-      <div class="section-heading"><h2 id="research-title">Research and projects</h2><p>I study how vision systems behave under adverse weather, darkness, and constraints on computation.</p></div>
-      <div class="research-grid">
-        <article class="research-card"><div class="project-visual restoration-visual"><img src="images/derain_project/Graphic_Abstract.png" alt="Architecture diagram of the geometry and depth guided image deraining method" width="900" height="500" loading="lazy"></div><div class="project-copy"><p class="project-label">01.1 / Image restoration</p><h3>Recovering useful visual information</h3><p>Geometry and depth cues for robust image deraining, alongside ongoing research into restoration across weather and lighting conditions.</p><details><summary>My contribution <span aria-hidden="true">+</span></summary><p>Led software, formal analysis, data curation, and original drafting for the published deraining study, with shared methodological contributions.</p></details><a class="project-link" href="https://doi.org/10.3390/computers14010011" target="_blank" rel="noopener">Read the published work <span aria-hidden="true">↗</span></a></div></article>
-        <article class="research-card"><div class="project-visual evaluation-visual" role="img" aria-label="Evaluation workflow from visual input through detection and range estimation to safety screening"><div class="eval-top"><span>RURAL ROAD PERCEPTION</span><span class="eval-status">Research prototype</span></div><div class="eval-flow"><span>Visual input</span><i aria-hidden="true">↓</i><div><b>Detection</b><b>Range</b></div><i aria-hidden="true">↓</i><span>Safety screening</span></div><div class="eval-bottom"><span>Scene separation</span><span>Error analysis</span></div></div><div class="project-copy"><p class="project-label">01.2 / Transportation perception</p><h3>Understanding hazards and model limits</h3><p>Nighttime deer detection, range estimation, and cooperative vehicle–roadside hazard research, with evaluation across scenes and operating conditions.</p><details><summary>My contribution <span aria-hidden="true">+</span></summary><p>Developed an efficient detection model, contributed to data collection and experimental analysis, and debugged V2X communications during North Carolina field tests and UGA prototype tests.</p></details><a class="project-link" href="#experience">Research experience <span aria-hidden="true">↓</span></a></div></article>
-        <article class="research-card"><div class="project-visual traffic-visual"><img src="images/VISTA/VISTA.png" alt="VISTA framework for traffic video interpretation and risk inference" width="900" height="500" loading="lazy"></div><div class="project-copy"><p class="project-label">01.3 / Vision language models</p><h3>Interpreting traffic scenes</h3><p>Structured prompting and collaborative model reasoning for traffic video interpretation, road conditions, and risk inference.</p><details><summary>My contribution <span aria-hidden="true">+</span></summary><p>Contributed to data processing, results analysis, and manuscript preparation for the published traffic-video study. My broader research also explores compact models and their quality–compute tradeoffs.</p></details><a class="project-link" href="https://doi.org/10.3390/computers14110490" target="_blank" rel="noopener">Read the published work <span aria-hidden="true">↗</span></a></div></article>
-      </div>
-    </section></div>
-
-    <section class="container section experience-section" id="experience" aria-labelledby="experience-title">
-      <div class="section-top"><p class="eyebrow">02 / Experience</p><a class="text-link" href="files/Ningning_Xu_CV.pdf" target="_blank" rel="noopener">Full CV <span aria-hidden="true">↗</span></a></div>
-      <div class="section-heading"><h2 id="experience-title">Research meets engineering</h2><p>Experience developing research methods, building applications, and testing systems with engineering teams.</p></div>
-      <div class="experience-list">
-        <article class="experience-row"><div class="experience-date">2023 — present<span class="experience-type">Doctoral research</span></div><div class="experience-description"><div class="experience-role"><h3>University of Georgia</h3><span class="organization-note">College of Engineering</span></div><p class="position">PhD Researcher · Advisor Jidong Yang</p><p>Image restoration, efficient vision models, and road hazard perception. Led collaborative restoration studies and contributed detection algorithms, experimental analysis, and V2X debugging to transportation research.</p><p class="experience-note">Also participated as a student researcher in a faculty-led UGA–Astec silo-inspection collaboration, August–December 2024.</p></div></article>
-        <article class="experience-row"><div class="experience-date">May — August 2026<span class="experience-type">Industry internship</span></div><div class="experience-description"><div class="experience-role"><h3>Astec Digital</h3><span class="organization-note">ATG team</span></div><p class="position">Computer Vision Engineer Intern</p><p>Developed truck and truck-bed detection and segmentation components for loading-area monitoring. Built two SiloBot web applications for inspection-image and video processing, question answering, and report preparation.</p><p class="experience-note">Development completed through internal testing.</p></div></article>
-        <article class="experience-row"><div class="experience-date">August 2021 — July 2023<span class="experience-type">Engineering</span></div><div class="experience-description"><div class="experience-role"><h3>Huawei</h3><span class="organization-note">AR-HUD testing</span></div><p class="position">Test Engineer</p><p>Developed a Python framework for automated AR-HUD image-quality testing and collaborated with hardware engineers on vehicle integration and validation. Shared testing procedures through internal technical articles and training videos.</p></div></article>
-      </div>
-    </section>
-
-    <section class="container section publications-section" id="publications" aria-labelledby="publications-title">
-      <div class="section-top"><p class="eyebrow">03 / Publications</p><a class="text-link" href="https://scholar.google.com/citations?user=yEIAZ4AAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar <span aria-hidden="true">↗</span></a></div>
-      <div class="section-heading"><h2 id="publications-title">Published work</h2><p>Journal articles, a conference proceedings paper, and a workshop paper. <span class="contribution-note">* Equal contribution where indicated.</span></p></div>
-      <div class="publication-tools" hidden><div class="publication-filters" role="group" aria-label="Filter publications by topic"><button type="button" data-filter="all" aria-pressed="true">All work</button><button type="button" data-filter="vision" aria-pressed="false">Computer vision</button><button type="button" data-filter="reasoning" aria-pressed="false">Reasoning</button><button type="button" data-filter="statistics" aria-pressed="false">Statistics</button></div><p class="publication-count" aria-live="polite">6 publications</p></div>
-      <div class="publication-list">
-        <article class="publication" data-topics="vision reasoning"><div class="publication-index">01</div><div class="publication-content"><p class="venue">Applied Computing and Intelligence <span>2025 · Journal</span></p><h3><a href="https://doi.org/10.3934/aci.2025018" target="_blank" rel="noopener">Multi-agent visual-language reasoning for comprehensive highway scene understanding</a></h3><p class="authors">Yunxiang Yang, <strong>Ningning Xu</strong>, Jidong J. Yang</p><div class="paper-links"><a href="https://doi.org/10.3934/aci.2025018" target="_blank" rel="noopener">Paper ↗</a><a href="https://github.com/SMIL-AI/SMART-VIEW" target="_blank" rel="noopener">Code ↗</a></div></div><span class="publication-year" aria-hidden="true">2025</span></article>
-        <article class="publication" data-topics="vision reasoning"><div class="publication-index">02</div><div class="publication-content"><p class="venue">Computers <span>2025 · Journal</span></p><h3><a href="https://doi.org/10.3390/computers14110490" target="_blank" rel="noopener">Structured Prompting and Collaborative Multi-Agent Knowledge Distillation for Traffic Video Interpretation and Risk Inference</a></h3><p class="authors">Yunxiang Yang, <strong>Ningning Xu</strong>, Jidong J. Yang</p><div class="paper-links"><a href="https://doi.org/10.3390/computers14110490" target="_blank" rel="noopener">Paper ↗</a><a href="https://github.com/XComedian/VISTA" target="_blank" rel="noopener">Code ↗</a></div></div><span class="publication-year" aria-hidden="true">2025</span></article>
-        <article class="publication" data-topics="vision"><div class="publication-index">03</div><div class="publication-content"><p class="venue">IEEE ICRA <span>2025 · Conference proceedings</span></p><h3><a href="https://doi.org/10.1109/ICRA55743.2025.11127429" target="_blank" rel="noopener">Depth Estimation Based on 3D Gaussian Splatting Siamese Defocus</a></h3><p class="authors">Jinchang Zhang*, <strong>Ningning Xu*</strong>, Hao Zhang, Guoyu Lu</p><div class="paper-links"><a href="https://doi.org/10.1109/ICRA55743.2025.11127429" target="_blank" rel="noopener">Paper ↗</a><a href="https://arxiv.org/abs/2409.12323" target="_blank" rel="noopener">Preprint ↗</a></div></div><span class="publication-year" aria-hidden="true">2025</span></article>
-        <article class="publication" data-topics="vision"><div class="publication-index">04</div><div class="publication-content"><p class="venue">Computers <span>2025 · Journal</span></p><h3><a href="https://doi.org/10.3390/computers14010011" target="_blank" rel="noopener">Leveraging Scene Geometry and Depth Information for Robust Image Deraining</a></h3><p class="authors"><strong>Ningning Xu</strong>, Jidong J. Yang</p><div class="paper-links"><a href="https://doi.org/10.3390/computers14010011" target="_blank" rel="noopener">Paper ↗</a><a href="https://github.com/XComedian/DerainDepth" target="_blank" rel="noopener">Code ↗</a></div></div><span class="publication-year" aria-hidden="true">2025</span></article>
-        <article class="publication" data-topics="reasoning"><div class="publication-index">05</div><div class="publication-content"><p class="venue">NeurIPS MATH-AI Workshop <span>2025 · Workshop</span></p><h3><a href="https://openreview.net/forum?id=R3rTyISf0v" target="_blank" rel="noopener">Learning How to Use Tools, Not Just When: Pattern-Aware Tool-Integrated Reasoning</a></h3><p class="authors"><strong>Ningning Xu</strong>, Yuxuan Jiang, Shubhashis Roy Dipta</p><div class="paper-links"><a href="https://openreview.net/forum?id=R3rTyISf0v" target="_blank" rel="noopener">Workshop paper ↗</a></div></div><span class="publication-year" aria-hidden="true">2025</span></article>
-        <article class="publication" data-topics="statistics"><div class="publication-index">06</div><div class="publication-content"><p class="venue">Frontiers in Psychology <span>2021 · Journal</span></p><h3><a href="https://doi.org/10.3389/fpsyg.2021.628607" target="_blank" rel="noopener">Remedial Teaching and Learning From a Cognitive Diagnostic Model Perspective: Taking the Data Distribution Characteristics as an Example</a></h3><p class="authors">He Ren, <strong>Ningning Xu</strong>, Yuxiang Lin, Shumei Zhang, Tao Yang</p><div class="paper-links"><a href="https://doi.org/10.3389/fpsyg.2021.628607" target="_blank" rel="noopener">Paper ↗</a></div></div><span class="publication-year" aria-hidden="true">2021</span></article>
-      </div>
-    </section>
-
-    <div class="about-band" id="about"><section class="container section about-section" aria-labelledby="about-title"><div><p class="eyebrow">04 / Background</p><h2 id="about-title">A foundation in statistics.<br>A focus on vision.</h2><p class="about-copy">I’m a PhD candidate in Engineering at the University of Georgia, advised by <a href="https://smil.engr.uga.edu/" target="_blank" rel="noopener">Jidong Yang</a>. Before UGA, I studied statistics at Beijing Normal University, where I earned my bachelor’s and master’s degrees under Junlong Zhao.</p><p class="about-copy">I’m interested in industry roles in machine learning, computer vision, and data science after my expected graduation in May 2027.</p><div class="skill-list" aria-label="Technical skills"><span>Python</span><span>PyTorch</span><span>NumPy</span><span>pandas</span><span>SQL</span><span>R</span></div><p class="personal-note">Away from research, you’ll often find me on a basketball court.</p></div><div class="education-list"><h3>Education</h3><div class="education-item"><span class="education-date">2023 — 2027 expected</span><h4>University of Georgia</h4><p>PhD in Engineering</p><span>College of Engineering</span></div><div class="education-item"><span class="education-date">2019 — 2021</span><h4>Beijing Normal University</h4><p>Master of Applied Statistics</p><span>School of Statistics</span></div><div class="education-item"><span class="education-date">2015 — 2019</span><h4>Beijing Normal University</h4><p>BS in Statistics</p><span>School of Statistics</span></div></div></section></div>
-    <section class="container contact-section" aria-labelledby="contact-title"><div><p class="eyebrow">Let’s connect</p><h2 id="contact-title">Have a research problem<br>or an opportunity in mind?</h2></div><a class="contact-email" href="mailto:Ningning.Xu@uga.edu">Ningning.Xu@uga.edu <span aria-hidden="true">↗</span></a></section>
-  </main>
-  <footer class="container site-footer"><p>© 2026 Ningning Xu<span>Last updated October 2026</span></p><a href="#home">Back to top ↑</a></footer>
+    <div class="scroll-rod scroll-rod-bottom" aria-hidden="true"></div>
+  </div>
 </body>
 </html>

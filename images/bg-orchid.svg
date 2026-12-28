@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <!-- Soft valley mist gradient -->
+    <linearGradient id="orchidMist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5f2ea" stop-opacity="0"/>
+      <stop offset="62%" stop-color="#e5e1d6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#d2ccc0" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <linearGradient id="orchidLeafDark" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1b241e" stop-opacity="0.78"/>
+      <stop offset="55%" stop-color="#314036" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#4e5d53" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <linearGradient id="orchidLeafSoft" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#35443a" stop-opacity="0.52"/>
+      <stop offset="60%" stop-color="#5a6a5f" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#7c8980" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <filter id="rockWash" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="orchidPetalSoft" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="0.9"/>
+    </filter>
+
+    <!-- Calligraphic Wild Orchid Blossom (幽兰花朵) -->
+    <g id="orchidFlower">
+      <g fill="#2b362f" fill-opacity="0.52" filter="url(#orchidPetalSoft)">
+        <!-- Upper sepal -->
+        <path d="M0 0 C -4 -10, -3 -24, 1 -32 C 5 -22, 5 -10, 0 0 Z"/>
+        <!-- Left & right sweeping petals -->
+        <path d="M0 0 C -11 -7, -23 -9, -31 -4 C -22 2, -10 4, 0 0 Z"/>
+        <path d="M0 0 C 11 -7, 23 -9, 31 -4 C 22 2, 10 4, 0 0 Z"/>
+        <!-- Lower twin petals -->
+        <path d="M0 0 C -9 8, -14 19, -12 28 C -4 21, -1 10, 0 0 Z"/>
+        <path d="M0 0 C 9 8, 14 19, 12 28 C 4 21, 1 10, 0 0 Z"/>
+      </g>
+      <!-- Sumi-ink orchid heart (点心) -->
+      <circle cx="0" cy="0" r="2.6" fill="#181c19" opacity="0.88"/>
+      <circle cx="-3.5" cy="2.2" r="1.4" fill="#181c19" opacity="0.72"/>
+      <circle cx="3.5" cy="2.2" r="1.4" fill="#181c19" opacity="0.72"/>
+    </g>
+  </defs>
+
+  <rect width="900" height="900" fill="url(#orchidMist)"/>
+
+  <!-- Subtle Ink-Wash Valley Rocks at Lower Left & Right (山石托兰) -->
+  <path d="M-15 905 L -15 760 C 38 742, 92 752, 142 786 C 188 818, 224 854, 266 905 Z"
+        fill="#2c322e" fill-opacity="0.12" filter="url(#rockWash)"/>
+  <path d="M915 905 L 915 776 C 858 760, 804 776, 756 814 C 716 846, 686 876, 654 905 Z"
+        fill="#2c322e" fill-opacity="0.1" filter="url(#rockWash)"/>
+
+  <!-- LEFT WILD ORCHID CLUMP (左侧幽兰 · 撇叶舒展) -->
+  <g opacity="0.34" fill="none" stroke-linecap="round">
+    <!-- Flowing calligraphic ribbon leaves (凤眼交错) -->
+    <path d="M84 826 C 68 720, 86 602, 152 496 C 182 448, 218 418, 256 402"
+          stroke="url(#orchidLeafDark)" stroke-width="5.2"/>
+    <path d="M96 828 C 118 712, 168 614, 248 548 C 288 515, 326 502, 362 504"
+          stroke="url(#orchidLeafDark)" stroke-width="4.6"/>
+    <path d="M74 824 C 34 736, 20 644, 38 552 C 48 502, 68 462, 94 432"
+          stroke="url(#orchidLeafSoft)" stroke-width="4.2"/>
+    <path d="M108 834 C 154 756, 216 704, 294 676 C 332 662, 366 664, 394 678"
+          stroke="url(#orchidLeafSoft)" stroke-width="3.8"/>
+    <path d="M88 824 C 102 686, 134 556, 188 456"
+          stroke="url(#orchidLeafSoft)" stroke-width="3.2"/>
+    <path d="M64 832 C 92 780, 140 744, 198 732"
+          stroke="url(#orchidLeafDark)" stroke-width="3"/>
+
+    <!-- Slender Flower Stalks & Blossoms (兰箭与兰花) -->
+    <path d="M98 818 C 118 714, 152 622, 206 544 C 228 512, 252 488, 276 472"
+          stroke="#253029" stroke-width="2" opacity="0.72"/>
+    <path d="M108 822 C 148 736, 196 664, 256 614"
+          stroke="#253029" stroke-width="1.7" opacity="0.62"/>
+    <use href="#orchidFlower" transform="translate(274, 474) rotate(24) scale(0.95)"/>
+    <use href="#orchidFlower" transform="translate(226, 524) rotate(-18) scale(0.84)"/>
+    <use href="#orchidFlower" transform="translate(256, 612) rotate(32) scale(0.86)"/>
+  </g>
+
+  <!-- RIGHT WILD ORCHID CLUMP (右侧幽兰 · 疏朗清雅) -->
+  <g opacity="0.3" fill="none" stroke-linecap="round">
+    <path d="M812 836 C 818 732, 792 620, 728 524 C 696 476, 658 446, 620 434"
+          stroke="url(#orchidLeafDark)" stroke-width="4.8"/>
+    <path d="M800 840 C 774 734, 722 648, 646 592 C 608 564, 570 554, 536 558"
+          stroke="url(#orchidLeafSoft)" stroke-width="4.2"/>
+    <path d="M824 838 C 858 754, 870 668, 854 584 C 844 534, 824 494, 798 464"
+          stroke="url(#orchidLeafSoft)" stroke-width="3.8"/>
+    <path d="M788 844 C 744 776, 686 732, 616 714"
+          stroke="url(#orchidLeafDark)" stroke-width="3.4"/>
+
+    <!-- Flower Stalk & Blossoms -->
+    <path d="M802 832 C 778 736, 742 652, 688 584 C 668 558, 646 538, 624 524"
+          stroke="#253029" stroke-width="1.9" opacity="0.7"/>
+    <use href="#orchidFlower" transform="translate(626, 526) rotate(-26) scale(0.9)"/>
+    <use href="#orchidFlower" transform="translate(676, 574) rotate(18) scale(0.8)"/>
+  </g>
+
+  <!-- Distant Upper-Right Whisper of Hanging Orchid Leaves -->
+  <g opacity="0.16" fill="none" stroke="#2c3830" stroke-linecap="round">
+    <path d="M905 110 C 842 138, 792 178, 756 232" stroke-width="3.2"/>
+    <path d="M908 134 C 858 176, 822 222, 802 276" stroke-width="2.4"/>
+    <path d="M884 96 C 826 112, 774 136, 726 174" stroke-width="2.2"/>
+  </g>
+</svg>

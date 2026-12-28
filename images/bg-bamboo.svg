@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <!-- Soft morning mountain mist gradient -->
+    <linearGradient id="bambooMist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5f2ea" stop-opacity="0"/>
+      <stop offset="58%" stop-color="#e7e3d8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#d2cdc0" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <!-- Bamboo stalk ink wash gradients -->
+    <linearGradient id="stalkDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1f2922" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#35463b" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#1f2922" stop-opacity="0.64"/>
+    </linearGradient>
+    <linearGradient id="stalkSoft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#35463b" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#5a6b5f" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#35463b" stop-opacity="0.42"/>
+    </linearGradient>
+
+    <!-- Soft ink-wash blur for distant grove & drifting mist -->
+    <filter id="mistBlur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="distantBlur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+
+    <!-- Reusable calligraphic bamboo leaf (尖锐舒展的墨竹叶) -->
+    <path id="leafLong" d="M0 0 C 18 -6, 48 -6, 78 2 C 48 6, 18 5, 0 0 Z"/>
+    <path id="leafMid" d="M0 0 C 14 -5, 36 -5, 58 2 C 36 5, 14 4, 0 0 Z"/>
+  </defs>
+
+  <rect width="900" height="900" fill="url(#bambooMist)"/>
+
+  <!-- Distant Misty Bamboo Grove (远景淡墨竹影) -->
+  <g opacity="0.11" filter="url(#distantBlur)" fill="#2d3b32" stroke="#2d3b32" stroke-linecap="round">
+    <path d="M185 900 L 204 220" stroke-width="5"/>
+    <path d="M235 900 L 248 290" stroke-width="3.5"/>
+    <path d="M315 900 L 322 410" stroke-width="2.6"/>
+    <path d="M610 900 L 598 370" stroke-width="2.8"/>
+    <path d="M675 900 L 660 250" stroke-width="4.2"/>
+    <path d="M720 900 L 708 190" stroke-width="5.2"/>
+    <!-- Faint distant leaf clusters -->
+    <g transform="translate(200, 320) rotate(-18)">
+      <use href="#leafMid" transform="rotate(-24)"/>
+      <use href="#leafLong" transform="rotate(6)"/>
+      <use href="#leafMid" transform="rotate(34)"/>
+    </g>
+    <g transform="translate(664, 300) rotate(165)">
+      <use href="#leafLong" transform="rotate(-22)"/>
+      <use href="#leafMid" transform="rotate(8)"/>
+      <use href="#leafMid" transform="rotate(34)"/>
+    </g>
+    <g transform="translate(710, 230) rotate(148)">
+      <use href="#leafLong" transform="rotate(-14)"/>
+      <use href="#leafMid" transform="rotate(20)"/>
+    </g>
+  </g>
+
+  <!-- Soft Mountain Mist Band Drifting Through Grove -->
+  <path d="M-20 675 Q 190 620, 420 662 T 920 638 L 920 755 Q 660 728, 390 758 T -20 735 Z"
+        fill="#f5f2ea" fill-opacity="0.58" filter="url(#mistBlur)"/>
+
+  <!-- LEFT FOREGROUND BAMBOO STALKS (左侧近景墨竹 · 竹节分明) -->
+  <g opacity="0.34">
+    <!-- Primary Left Stalk (slanted gently rightward) -->
+    <g stroke-linecap="round">
+      <!-- Segmented internodes -->
+      <path d="M78 900 L 84 792" stroke="url(#stalkDark)" stroke-width="11"/>
+      <path d="M84 786 L 91 666" stroke="url(#stalkDark)" stroke-width="10"/>
+      <path d="M91 660 L 99 536" stroke="url(#stalkDark)" stroke-width="9"/>
+      <path d="M99 530 L 108 408" stroke="url(#stalkDark)" stroke-width="8"/>
+      <path d="M108 402 L 118 286" stroke="url(#stalkDark)" stroke-width="7"/>
+      <path d="M118 280 L 128 168" stroke="url(#stalkDark)" stroke-width="5.8"/>
+      <path d="M128 162 L 138 62" stroke="url(#stalkDark)" stroke-width="4.5"/>
+
+      <!-- Calligraphic Ink Bamboo Nodes (竹节) -->
+      <path d="M74 790 Q 84 786, 94 790" fill="none" stroke="#18201b" stroke-width="2.6"/>
+      <path d="M82 664 Q 91 660, 100 664" fill="none" stroke="#18201b" stroke-width="2.4"/>
+      <path d="M91 534 Q 99 530, 107 534" fill="none" stroke="#18201b" stroke-width="2.2"/>
+      <path d="M101 406 Q 108 402, 115 406" fill="none" stroke="#18201b" stroke-width="2"/>
+      <path d="M111 284 Q 118 280, 125 284" fill="none" stroke="#18201b" stroke-width="1.8"/>
+      <path d="M122 166 Q 128 162, 134 166" fill="none" stroke="#18201b" stroke-width="1.6"/>
+    </g>
+
+    <!-- Companion Slender Left Stalk -->
+    <g stroke-linecap="round" opacity="0.72">
+      <path d="M138 900 L 143 760 L 149 620 L 156 485 L 164 358 L 172 245" fill="none" stroke="url(#stalkSoft)" stroke-width="5.5"/>
+      <path d="M138 760 Q 143 757, 148 760 M144 620 Q 149 617, 154 620 M151 485 Q 156 482, 161 485 M159 358 Q 164 355, 169 358"
+            fill="none" stroke="#243028" stroke-width="1.7"/>
+    </g>
+
+    <!-- Fine Twigs & "个 / 介" Calligraphic Leaf Clusters (Left Side) -->
+    <g fill="#1f2a22" stroke="#1f2a22" stroke-linecap="round">
+      <!-- Upper-left sweeping branch -->
+      <path d="M128 164 Q 168 148, 212 152 M168 152 Q 198 134, 232 132" fill="none" stroke-width="1.4" opacity="0.75"/>
+      <g transform="translate(206, 150) rotate(12)">
+        <use href="#leafLong" transform="rotate(-18)" opacity="0.88"/>
+        <use href="#leafLong" transform="rotate(8)" opacity="0.78"/>
+        <use href="#leafMid" transform="rotate(34)" opacity="0.68"/>
+      </g>
+      <g transform="translate(168, 154) rotate(28)">
+        <use href="#leafMid" transform="rotate(-14)" opacity="0.72"/>
+        <use href="#leafLong" transform="rotate(16)" opacity="0.82"/>
+      </g>
+
+      <!-- Mid-left graceful leaf cluster -->
+      <path d="M108 404 Q 148 390, 190 402 M148 394 Q 178 378, 210 382" fill="none" stroke-width="1.35" opacity="0.7"/>
+      <g transform="translate(184, 400) rotate(18)">
+        <use href="#leafLong" transform="rotate(-24)" opacity="0.82"/>
+        <use href="#leafLong" transform="rotate(4)" opacity="0.9"/>
+        <use href="#leafMid" transform="rotate(30)" opacity="0.7"/>
+        <use href="#leafMid" transform="rotate(56)" opacity="0.56"/>
+      </g>
+      <g transform="translate(106, 408) rotate(148)">
+        <use href="#leafLong" transform="rotate(-12)" opacity="0.74"/>
+        <use href="#leafMid" transform="rotate(18)" opacity="0.62"/>
+      </g>
+
+      <!-- Lower-left soft leaf spray -->
+      <path d="M92 662 Q 134 646, 174 656" fill="none" stroke-width="1.3" opacity="0.65"/>
+      <g transform="translate(166, 654) rotate(22)">
+        <use href="#leafMid" transform="rotate(-20)" opacity="0.68"/>
+        <use href="#leafLong" transform="rotate(10)" opacity="0.76"/>
+        <use href="#leafMid" transform="rotate(38)" opacity="0.58"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- RIGHT FOREGROUND BAMBOO STALKS (右侧近景墨竹 · 疏影横斜) -->
+  <g opacity="0.32">
+    <!-- Primary Right Stalk (curving gently leftward) -->
+    <g stroke-linecap="round">
+      <path d="M812 900 L 804 776" stroke="url(#stalkDark)" stroke-width="11.5"/>
+      <path d="M804 770 L 795 642" stroke="url(#stalkDark)" stroke-width="10"/>
+      <path d="M795 636 L 785 508" stroke="url(#stalkDark)" stroke-width="8.8"/>
+      <path d="M785 502 L 774 378" stroke="url(#stalkDark)" stroke-width="7.6"/>
+      <path d="M774 372 L 762 252" stroke="url(#stalkDark)" stroke-width="6.4"/>
+      <path d="M762 246 L 749 132" stroke="url(#stalkDark)" stroke-width="5"/>
+      <path d="M749 126 L 736 32" stroke="url(#stalkDark)" stroke-width="3.8"/>
+
+      <!-- Bamboo Nodes (竹节) -->
+      <path d="M794 774 Q 804 770, 814 774" fill="none" stroke="#18201b" stroke-width="2.6"/>
+      <path d="M786 640 Q 795 636, 804 640" fill="none" stroke="#18201b" stroke-width="2.4"/>
+      <path d="M777 506 Q 785 502, 793 506" fill="none" stroke="#18201b" stroke-width="2.2"/>
+      <path d="M767 376 Q 774 372, 781 376" fill="none" stroke="#18201b" stroke-width="2"/>
+      <path d="M756 250 Q 762 246, 768 250" fill="none" stroke="#18201b" stroke-width="1.8"/>
+      <path d="M743 130 Q 749 126, 755 130" fill="none" stroke="#18201b" stroke-width="1.6"/>
+    </g>
+
+    <!-- Companion Slender Right Stalk -->
+    <g stroke-linecap="round" opacity="0.68">
+      <path d="M856 900 L 849 740 L 841 588 L 832 440 L 822 304 L 810 182" fill="none" stroke="url(#stalkSoft)" stroke-width="6"/>
+      <path d="M844 740 Q 849 737, 854 740 M836 588 Q 841 585, 846 588 M827 440 Q 832 437, 837 440 M817 304 Q 822 301, 827 304"
+            fill="none" stroke="#243028" stroke-width="1.7"/>
+    </g>
+
+    <!-- Fine Twigs & Sweeping Ink Bamboo Leaves (Right Side) -->
+    <g fill="#1f2a22" stroke="#1f2a22" stroke-linecap="round">
+      <!-- Upper-right overhanging bamboo spray -->
+      <path d="M762 248 Q 716 236, 668 252 M722 242 Q 690 226, 654 232" fill="none" stroke-width="1.4" opacity="0.74"/>
+      <g transform="translate(674, 250) rotate(162)">
+        <use href="#leafLong" transform="rotate(-22)" opacity="0.88"/>
+        <use href="#leafLong" transform="rotate(6)" opacity="0.8"/>
+        <use href="#leafMid" transform="rotate(32)" opacity="0.68"/>
+      </g>
+      <g transform="translate(718, 244) rotate(148)">
+        <use href="#leafMid" transform="rotate(-16)" opacity="0.72"/>
+        <use href="#leafLong" transform="rotate(14)" opacity="0.8"/>
+      </g>
+
+      <!-- Mid-right leaf cluster -->
+      <path d="M785 504 Q 742 492, 702 510 M746 498 Q 716 484, 684 494" fill="none" stroke-width="1.35" opacity="0.7"/>
+      <g transform="translate(708, 508) rotate(156)">
+        <use href="#leafLong" transform="rotate(-18)" opacity="0.84"/>
+        <use href="#leafMid" transform="rotate(12)" opacity="0.74"/>
+        <use href="#leafMid" transform="rotate(38)" opacity="0.58"/>
+      </g>
+
+      <!-- Lower-right gentle leaf cluster -->
+      <path d="M795 638 Q 758 626, 722 642" fill="none" stroke-width="1.3" opacity="0.64"/>
+      <g transform="translate(728, 640) rotate(154)">
+        <use href="#leafMid" transform="rotate(-20)" opacity="0.66"/>
+        <use href="#leafLong" transform="rotate(8)" opacity="0.74"/>
+        <use href="#leafMid" transform="rotate(34)" opacity="0.56"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Subtle Ink-Wash Garden Stone & Moss Grounding at Bottom -->
+  <path d="M0 892 Q 120 854, 245 884 T 515 888 T 775 866 Q 845 858, 900 882 L 900 900 L 0 900 Z"
+        fill="#27322a" fill-opacity="0.1" filter="url(#distantBlur)"/>
+</svg>

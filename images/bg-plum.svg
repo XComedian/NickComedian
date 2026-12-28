@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <!-- Soft winter-dawn Xuan-paper mist -->
+    <linearGradient id="plumMist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5f2ea" stop-opacity="0"/>
+      <stop offset="62%" stop-color="#e8e2d7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#d7cfc2" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <linearGradient id="plumBranch" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1b1d1b" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#353835" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#4e514d" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <radialGradient id="plumPetal" cx="45%" cy="45%" r="58%">
+      <stop offset="0%" stop-color="#faf7f0" stop-opacity="0.88"/>
+      <stop offset="62%" stop-color="#c97b6d" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#a63a2b" stop-opacity="0.62"/>
+    </radialGradient>
+
+    <radialGradient id="plumPetalInk" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#faf7f0" stop-opacity="0.82"/>
+      <stop offset="70%" stop-color="#6b6e68" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#2c302c" stop-opacity="0.48"/>
+    </radialGradient>
+
+    <filter id="plumBlur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="petalSoft" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="0.8"/>
+    </filter>
+
+    <!-- 5-petal Vermilion-Ink Plum Blossom (朱墨梅花) -->
+    <g id="blossomRed">
+      <g filter="url(#petalSoft)">
+        <circle cx="0" cy="-9" r="7" fill="url(#plumPetal)"/>
+        <circle cx="8.6" cy="-2.8" r="7" fill="url(#plumPetal)"/>
+        <circle cx="5.3" cy="7.3" r="7" fill="url(#plumPetal)"/>
+        <circle cx="-5.3" cy="7.3" r="7" fill="url(#plumPetal)"/>
+        <circle cx="-8.6" cy="-2.8" r="7" fill="url(#plumPetal)"/>
+      </g>
+      <circle cx="0" cy="0" r="2.6" fill="#6b251c" opacity="0.65"/>
+      <g stroke="#2a2825" stroke-width="0.9" stroke-linecap="round" opacity="0.72">
+        <path d="M0 0 L -2 -7 M0 0 L 3 -6.5 M0 0 L 6 1 M0 0 L -5 3 M0 0 L 1 6.5"/>
+      </g>
+      <g fill="#a63a2b" opacity="0.85">
+        <circle cx="-2" cy="-7.2" r="1.1"/>
+        <circle cx="3.1" cy="-6.8" r="1.1"/>
+        <circle cx="6.2" cy="1.1" r="1.1"/>
+        <circle cx="-5.2" cy="3.1" r="1.1"/>
+        <circle cx="1.1" cy="6.8" r="1.1"/>
+      </g>
+    </g>
+
+    <!-- Pale Ink Plum Blossom (淡墨白梅) -->
+    <g id="blossomInk">
+      <g filter="url(#petalSoft)">
+        <circle cx="0" cy="-8" r="6.2" fill="url(#plumPetalInk)"/>
+        <circle cx="7.6" cy="-2.5" r="6.2" fill="url(#plumPetalInk)"/>
+        <circle cx="4.7" cy="6.5" r="6.2" fill="url(#plumPetalInk)"/>
+        <circle cx="-4.7" cy="6.5" r="6.2" fill="url(#plumPetalInk)"/>
+        <circle cx="-7.6" cy="-2.5" r="6.2" fill="url(#plumPetalInk)"/>
+      </g>
+      <circle cx="0" cy="0" r="2.2" fill="#2c2e2c" opacity="0.58"/>
+    </g>
+  </defs>
+
+  <rect width="900" height="900" fill="url(#plumMist)"/>
+
+  <!-- Distant Soft Mist Cloud -->
+  <path d="M-20 710 Q 220 660, 460 705 T 920 675 L 920 790 Q 640 760, 380 795 T -20 770 Z"
+        fill="#f5f2ea" fill-opacity="0.55" filter="url(#plumBlur)"/>
+
+  <!-- LOWER-LEFT GNARLED PLUM TRUNK & BRANCHES (左下老梅虬枝) -->
+  <g opacity="0.34">
+    <!-- Main weathered trunk -->
+    <path d="M-10 890 C 35 845, 78 790, 96 726 C 110 676, 86 632, 118 584 C 148 538, 206 520, 268 494"
+          fill="none" stroke="url(#plumBranch)" stroke-width="11" stroke-linecap="round"/>
+    <!-- Angular secondary branches -->
+    <path d="M100 688 C 148 666, 198 668, 256 642 C 292 626, 322 604, 348 582"
+          fill="none" stroke="url(#plumBranch)" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M158 552 C 154 494, 178 442, 212 396"
+          fill="none" stroke="url(#plumBranch)" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M214 516 C 248 486, 286 472, 330 468"
+          fill="none" stroke="url(#plumBranch)" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M242 648 C 266 672, 294 684, 326 688"
+          fill="none" stroke="url(#plumBranch)" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Fine ink twigs -->
+    <path d="M180 442 L 154 410 M274 478 L 298 446 M294 624 L 318 644"
+          fill="none" stroke="#262826" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- Blossoms & Buds on Left Branches -->
+    <use href="#blossomRed" transform="translate(212, 404) scale(0.95)"/>
+    <use href="#blossomInk" transform="translate(174, 444) scale(0.82)"/>
+    <use href="#blossomRed" transform="translate(264, 492) scale(1.08)"/>
+    <use href="#blossomRed" transform="translate(318, 468) scale(0.84)"/>
+    <use href="#blossomInk" transform="translate(230, 520) scale(0.76)"/>
+    <use href="#blossomRed" transform="translate(258, 642) scale(0.98)"/>
+    <use href="#blossomInk" transform="translate(316, 604) scale(0.88)"/>
+    <use href="#blossomRed" transform="translate(344, 582) scale(0.74)"/>
+    <!-- Tiny Crimson Buds (花苞) -->
+    <g fill="#a63a2b" opacity="0.76">
+      <circle cx="154" cy="410" r="3.4"/>
+      <circle cx="298" cy="446" r="3.6"/>
+      <circle cx="326" cy="688" r="3.2"/>
+      <circle cx="192" cy="496" r="3"/>
+      <circle cx="288" cy="668" r="2.8"/>
+    </g>
+  </g>
+
+  <!-- UPPER-RIGHT OVERHANGING PLUM BRANCH (右上探枝墨梅) -->
+  <g opacity="0.3">
+    <path d="M915 162 C 858 190, 804 206, 756 244 C 718 274, 686 286, 636 292"
+          fill="none" stroke="url(#plumBranch)" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M788 220 C 760 258, 742 296, 728 346"
+          fill="none" stroke="url(#plumBranch)" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M718 274 C 692 252, 666 238, 632 234"
+          fill="none" stroke="url(#plumBranch)" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M842 194 C 824 234, 816 268, 822 308"
+          fill="none" stroke="url(#plumBranch)" stroke-width="2.6" stroke-linecap="round"/>
+
+    <use href="#blossomRed" transform="translate(648, 290) scale(0.92)"/>
+    <use href="#blossomInk" transform="translate(702, 272) scale(0.84)"/>
+    <use href="#blossomRed" transform="translate(730, 336) scale(0.88)"/>
+    <use href="#blossomInk" transform="translate(646, 236) scale(0.76)"/>
+    <use href="#blossomRed" transform="translate(818, 298) scale(0.82)"/>
+    <g fill="#a63a2b" opacity="0.72">
+      <circle cx="628" cy="292" r="3.2"/>
+      <circle cx="722" cy="356" r="3"/>
+      <circle cx="626" cy="232" r="2.8"/>
+      <circle cx="770" cy="268" r="3.1"/>
+    </g>
+  </g>
+
+  <!-- Floating Falling Plum Petals (零星飘落梅瓣) -->
+  <g fill="#a63a2b" opacity="0.24" filter="url(#petalSoft)">
+    <ellipse cx="592" cy="354" rx="4.2" ry="2.6" transform="rotate(-24 592 354)"/>
+    <ellipse cx="642" cy="412" rx="3.4" ry="2.2" transform="rotate(32 642 412)"/>
+    <ellipse cx="386" cy="542" rx="3.8" ry="2.4" transform="rotate(-16 386 542)"/>
+  </g>
+</svg>

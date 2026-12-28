@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <!-- Soft autumn-morning mist -->
+    <linearGradient id="chrysMist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5f2ea" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#e8e2d5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#d5cdbf" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <radialGradient id="chrysCenter" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#9a7438" stop-opacity="0.78"/>
+      <stop offset="65%" stop-color="#7c5e2d" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2c2e2b" stop-opacity="0.1"/>
+    </radialGradient>
+
+    <filter id="chrysBlur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="4.5"/>
+    </filter>
+    <filter id="chrysSoft" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="0.8"/>
+    </filter>
+
+    <!-- Single slender curling chrysanthemum petal -->
+    <path id="chrysPetal" d="M0 0 C -3.5 -10, -4 -24, 0 -36 C 4 -24, 3.5 -10, 0 0 Z"/>
+    <path id="chrysPetalShort" d="M0 0 C -3 -8, -3.2 -18, 0 -26 C 3.2 -18, 3 -8, 0 0 Z"/>
+
+    <!-- Layered Ink-Wash Chrysanthemum Bloom (重瓣墨菊) -->
+    <g id="chrysBloom">
+      <!-- Outer soft ink petals -->
+      <g fill="#2b2f2c" fill-opacity="0.32" stroke="#1e221f" stroke-width="0.7" stroke-opacity="0.45" filter="url(#chrysSoft)">
+        <use href="#chrysPetal" transform="rotate(0)"/>
+        <use href="#chrysPetal" transform="rotate(24)"/>
+        <use href="#chrysPetal" transform="rotate(48)"/>
+        <use href="#chrysPetal" transform="rotate(72)"/>
+        <use href="#chrysPetal" transform="rotate(96)"/>
+        <use href="#chrysPetal" transform="rotate(120)"/>
+        <use href="#chrysPetal" transform="rotate(144)"/>
+        <use href="#chrysPetal" transform="rotate(168)"/>
+        <use href="#chrysPetal" transform="rotate(192)"/>
+        <use href="#chrysPetal" transform="rotate(216)"/>
+        <use href="#chrysPetal" transform="rotate(240)"/>
+        <use href="#chrysPetal" transform="rotate(264)"/>
+        <use href="#chrysPetal" transform="rotate(288)"/>
+        <use href="#chrysPetal" transform="rotate(312)"/>
+        <use href="#chrysPetal" transform="rotate(336)"/>
+      </g>
+      <!-- Inner pale rice-paper petals for layered volume -->
+      <g fill="#faf7f0" fill-opacity="0.78" stroke="#2c302d" stroke-width="0.85" stroke-opacity="0.52">
+        <use href="#chrysPetalShort" transform="rotate(12)"/>
+        <use href="#chrysPetalShort" transform="rotate(42)"/>
+        <use href="#chrysPetalShort" transform="rotate(72)"/>
+        <use href="#chrysPetalShort" transform="rotate(102)"/>
+        <use href="#chrysPetalShort" transform="rotate(132)"/>
+        <use href="#chrysPetalShort" transform="rotate(162)"/>
+        <use href="#chrysPetalShort" transform="rotate(192)"/>
+        <use href="#chrysPetalShort" transform="rotate(222)"/>
+        <use href="#chrysPetalShort" transform="rotate(252)"/>
+        <use href="#chrysPetalShort" transform="rotate(282)"/>
+        <use href="#chrysPetalShort" transform="rotate(312)"/>
+        <use href="#chrysPetalShort" transform="rotate(342)"/>
+      </g>
+      <!-- Warm muted gold-ink heart -->
+      <circle cx="0" cy="0" r="8" fill="url(#chrysCenter)"/>
+      <circle cx="0" cy="0" r="3" fill="#4a3a1e" opacity="0.62"/>
+    </g>
+
+    <!-- Lobed Ink-Wash Chrysanthemum Leaf (菊叶) -->
+    <g id="chrysLeaf">
+      <path d="M0 0 C 12 -14, 24 -18, 38 -12 C 32 -4, 46 -6, 56 2 C 44 10, 32 10, 26 16 C 14 14, 6 8, 0 0 Z"
+            fill="#27322a" fill-opacity="0.48" filter="url(#chrysSoft)"/>
+      <path d="M0 0 C 18 -2, 34 0, 50 2 M18 -1 L 28 -10 M24 1 L 32 10"
+            fill="none" stroke="#18201b" stroke-width="1" stroke-opacity="0.45" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect width="900" height="900" fill="url(#chrysMist)"/>
+
+  <!-- Drifting Autumn Mist Band -->
+  <path d="M-20 695 Q 240 652, 480 692 T 920 668 L 920 778 Q 650 748, 390 782 T -20 756 Z"
+        fill="#f5f2ea" fill-opacity="0.54" filter="url(#chrysBlur)"/>
+
+  <!-- LOWER-LEFT CHRYSANTHEMUM CLUSTER (左下秋菊傲霜) -->
+  <g opacity="0.34">
+    <!-- Woody curved stems -->
+    <path d="M58 900 C 66 802, 92 706, 146 616" fill="none" stroke="#263028" stroke-width="4" stroke-linecap="round"/>
+    <path d="M84 786 C 134 744, 186 710, 242 686" fill="none" stroke="#263028" stroke-width="3" stroke-linecap="round"/>
+    <path d="M116 682 C 88 646, 70 612, 60 572" fill="none" stroke="#263028" stroke-width="2.4" stroke-linecap="round"/>
+
+    <!-- Ink Leaves -->
+    <use href="#chrysLeaf" transform="translate(96, 756) rotate(-32) scale(1.15)"/>
+    <use href="#chrysLeaf" transform="translate(88, 782) rotate(148) scale(1.05)"/>
+    <use href="#chrysLeaf" transform="translate(152, 728) rotate(18) scale(1.1)"/>
+    <use href="#chrysLeaf" transform="translate(114, 676) rotate(-142) scale(0.95)"/>
+    <use href="#chrysLeaf" transform="translate(178, 708) rotate(-42) scale(0.9)"/>
+
+    <!-- Chrysanthemum Blooms -->
+    <use href="#chrysBloom" transform="translate(148, 610) scale(1.15)"/>
+    <use href="#chrysBloom" transform="translate(246, 684) scale(0.94)"/>
+    <use href="#chrysBloom" transform="translate(60, 568) scale(0.76)"/>
+  </g>
+
+  <!-- RIGHT-SIDE CHRYSANTHEMUM BRANCH (右侧墨菊清韵) -->
+  <g opacity="0.3">
+    <path d="M842 900 C 826 804, 796 716, 744 636" fill="none" stroke="#263028" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M804 776 C 756 742, 712 722, 664 714" fill="none" stroke="#263028" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M778 696 C 804 662, 824 628, 836 590" fill="none" stroke="#263028" stroke-width="2.2" stroke-linecap="round"/>
+
+    <use href="#chrysLeaf" transform="translate(794, 764) rotate(156) scale(1.1)"/>
+    <use href="#chrysLeaf" transform="translate(808, 792) rotate(-26) scale(1.0)"/>
+    <use href="#chrysLeaf" transform="translate(744, 732) rotate(-158) scale(0.95)"/>
+    <use href="#chrysLeaf" transform="translate(780, 692) rotate(24) scale(0.9)"/>
+
+    <use href="#chrysBloom" transform="translate(742, 632) scale(1.06)"/>
+    <use href="#chrysBloom" transform="translate(662, 714) scale(0.86)"/>
+    <use href="#chrysBloom" transform="translate(836, 588) scale(0.72)"/>
+  </g>
+
+  <!-- Subtle Distant Ink Grass Blades along Bottom -->
+  <g stroke="#2a332d" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.18">
+    <path d="M362 896 Q 372 864, 386 846 M374 896 Q 388 870, 404 858"/>
+    <path d="M542 896 Q 534 864, 522 848 M554 896 Q 564 872, 578 860"/>
+  </g>
+</svg>

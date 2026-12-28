@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Night ink sky gradient -->
+    <linearGradient id="skyDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111316" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#151719" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#151719" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Luminous silver-white moon halo (upper right) -->
+    <radialGradient id="moonGlowDark" cx="78%" cy="22%" r="22%">
+      <stop offset="0%" stop-color="#e9e4d7" stop-opacity="0.22"/>
+      <stop offset="32%" stop-color="#c9c4b8" stop-opacity="0.09"/>
+      <stop offset="70%" stop-color="#8b8b88" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#151719" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Distant mountain range (pale moonlit slate) -->
+    <linearGradient id="farMtnDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9c5ba" stop-opacity="0.14"/>
+      <stop offset="58%" stop-color="#7c7d7a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#151719" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Mid mountain range -->
+    <linearGradient id="midMtnDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9c9a92" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#4e504f" stop-opacity="0.09"/>
+      <stop offset="88%" stop-color="#222528" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#151719" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Near mountain ridge -->
+    <linearGradient id="nearMtnDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7b7a74" stop-opacity="0.17"/>
+      <stop offset="45%" stop-color="#34373a" stop-opacity="0.11"/>
+      <stop offset="85%" stop-color="#1a1d20" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#151719" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Night mist veils -->
+    <linearGradient id="mistBandDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151719" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#1d2023" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#151719" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="mistCloudDark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#26292d" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#1a1d20" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#151719" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Bottom fade into night canvas -->
+    <linearGradient id="bottomFadeDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151719" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#151719" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#151719" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="760" fill="url(#skyDark)"/>
+  <rect width="1600" height="760" fill="url(#moonGlowDark)"/>
+
+  <!-- Far distant mountain silhouettes -->
+  <path d="M-40 480 C90 420, 190 365, 310 385 C420 403, 515 318, 660 336 C790 352, 875 292, 1020 315 C1155 336, 1265 258, 1410 286 C1500 304, 1565 348, 1640 370 L1640 760 L-40 760 Z" fill="url(#farMtnDark)"/>
+
+  <!-- Upper mist veil -->
+  <ellipse cx="420" cy="425" rx="460" ry="62" fill="url(#mistCloudDark)"/>
+  <ellipse cx="1160" cy="395" rx="480" ry="68" fill="url(#mistCloudDark)"/>
+
+  <!-- Mid-ground peaks -->
+  <path d="M-40 545 C80 495, 165 445, 290 462 C415 478, 520 408, 650 432 C765 453, 860 398, 990 412 C1130 427, 1225 345, 1375 370 C1485 388, 1560 425, 1640 448 L1640 760 L-40 760 Z" fill="url(#midMtnDark)"/>
+
+  <!-- Mid-layer cloud mist -->
+  <rect x="0" y="435" width="1600" height="145" fill="url(#mistBandDark)"/>
+  <ellipse cx="800" cy="510" rx="640" ry="74" fill="url(#mistCloudDark)"/>
+
+  <!-- Near framing hills -->
+  <path d="M-40 590 C90 548, 225 538, 370 572 C495 601, 610 622, 740 628 L740 760 L-40 760 Z" fill="url(#nearMtnDark)"/>
+  <path d="M920 625 C1065 608, 1185 525, 1345 508 C1465 495, 1555 522, 1640 545 L1640 760 L920 760 Z" fill="url(#nearMtnDark)"/>
+
+  <!-- Subtle distant birds -->
+  <g fill="none" stroke="#dcd7cb" stroke-opacity="0.22" stroke-width="1.3" stroke-linecap="round">
+    <path d="M292 214 Q298 208 304 213 Q310 208 316 214"/>
+    <path d="M328 196 Q333 191 338 195 Q343 191 348 196"/>
+    <path d="M352 224 Q356 220 360 223 Q364 220 368 224"/>
+  </g>
+
+  <!-- Gentle bottom fade -->
+  <rect x="0" y="540" width="1600" height="220" fill="url(#bottomFadeDark)"/>
+</svg>
