@@ -3,6 +3,38 @@
 document.body.classList.add('js-ready');
 
 /* ==========================================================================
+   0. Opening Chinese Scroll Unfurling Animation (画卷徐徐展开)
+   ========================================================================== */
+const scrollIntro = document.querySelector('#scroll-intro');
+if (scrollIntro && document.documentElement.classList.contains('has-intro')) {
+  let finished = false;
+  const finishIntro = () => {
+    if (finished) return;
+    finished = true;
+    scrollIntro.classList.add('is-fading');
+    setTimeout(() => {
+      document.documentElement.classList.remove('has-intro');
+      scrollIntro.remove();
+    }, 900);
+  };
+
+  // Click/tap anywhere to skip immediately
+  scrollIntro.addEventListener('pointerdown', () => {
+    scrollIntro.classList.add('is-unsealing', 'is-open');
+    finishIntro();
+  }, { once: true });
+
+  // Unhurried choreography: rest closed -> unseal -> slowly unfurl -> reveal live page
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      setTimeout(() => scrollIntro.classList.add('is-unsealing'), 450);
+      setTimeout(() => scrollIntro.classList.add('is-open'), 680);
+      setTimeout(finishIntro, 2100);
+    });
+  });
+}
+
+/* ==========================================================================
    1. Light / Dark Ink Theme Toggle
    ========================================================================== */
 const themeToggle = document.querySelector('#theme-toggle');

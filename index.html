@@ -27,17 +27,34 @@
         document.documentElement.setAttribute('data-theme', theme);
         var meta = document.querySelector('meta[name="theme-color"]');
         if (meta) meta.setAttribute('content', theme === 'dark' ? '#151719' : '#f7f4ed');
+        var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!reduced) document.documentElement.classList.add('has-intro');
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="assets/css/portfolio.css?v=8">
-  <script src="assets/js/portfolio.js?v=8" defer></script>
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=11">
+  <script src="assets/js/portfolio.js?v=11" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Ningning Xu","alternateName":"Nick","url":"https://xcomedian.github.io/NickComedian/","image":"https://xcomedian.github.io/NickComedian/images/android-chrome-512x512.png","email":"mailto:Ningning.Xu@uga.edu","jobTitle":"PhD candidate in Engineering","affiliation":{"@type":"CollegeOrUniversity","name":"University of Georgia"},"sameAs":["https://github.com/XComedian","https://scholar.google.com/citations?user=yEIAZ4AAAAAJ&hl=en","https://www.linkedin.com/in/ningning-xu-b66840292/"]}
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Opening Chinese Scroll Unfurling Animation (画卷徐徐展开) -->
+  <div class="scroll-intro" id="scroll-intro" aria-hidden="true">
+    <div class="scroll-intro-stage">
+      <div class="intro-paper">
+        <div class="intro-paper-mist"></div>
+      </div>
+      <div class="intro-rod intro-rod-top"></div>
+      <div class="intro-rod intro-rod-bottom"></div>
+      <div class="intro-seal-wrap">
+        <span class="intro-ribbon"></span>
+        <span class="intro-seal">寧</span>
+      </div>
+    </div>
+  </div>
 
   <div class="scroll-mount">
     <div class="scroll-rod scroll-rod-top" aria-hidden="true"></div>

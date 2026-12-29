@@ -195,6 +195,192 @@ p {
   top: 12px;
 }
 
+/* ==========================================================================
+   Opening Chinese Scroll Unfurling Animation (画卷徐徐展开)
+   Pure GPU transform + opacity (60-120fps)
+   ========================================================================== */
+
+.scroll-intro {
+  display: none;
+}
+
+html.has-intro .scroll-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--outer-canvas);
+  background-image:
+    radial-gradient(ellipse 65% 45% at 20% 25%, rgba(62, 58, 50, 0.14), transparent 72%),
+    radial-gradient(ellipse 65% 45% at 80% 75%, rgba(62, 58, 50, 0.12), transparent 72%);
+  cursor: pointer;
+  opacity: 1;
+  transition: opacity 0.85s cubic-bezier(0.22, 0.8, 0.36, 1);
+  will-change: opacity;
+}
+
+[data-theme="dark"] html.has-intro .scroll-intro,
+html[data-theme="dark"].has-intro .scroll-intro {
+  background-image:
+    radial-gradient(ellipse 65% 45% at 20% 25%, rgba(160, 155, 145, 0.06), transparent 72%),
+    radial-gradient(ellipse 65% 45% at 80% 75%, rgba(160, 155, 145, 0.05), transparent 72%);
+}
+
+html.has-intro .scroll-intro.is-fading {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scroll-intro-stage {
+  position: relative;
+  width: min(1364px, 92vw);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Unfurling Xuan-paper core */
+.intro-paper {
+  position: absolute;
+  inset: 0;
+  background: var(--paper);
+  border-inline: 10px solid var(--mount-brocade);
+  box-shadow:
+    inset 1px 0 0 var(--mount-line),
+    inset -1px 0 0 var(--mount-line),
+    var(--scroll-shadow);
+  transform-origin: center center;
+  transform: scale3d(1, 0.012, 1);
+  will-change: transform;
+  overflow: hidden;
+  transition: transform 1.55s cubic-bezier(0.2, 0.78, 0.28, 1);
+}
+
+.intro-paper-mist {
+  position: absolute;
+  inset: 0;
+  background-image: var(--mountain-img);
+  background-size: cover;
+  background-position: center bottom;
+  opacity: 0.45;
+}
+
+.scroll-intro.is-open .intro-paper {
+  transform: scale3d(1, 1, 1);
+}
+
+/* Wooden Scroll Rollers (Top & Bottom) */
+.intro-rod {
+  position: absolute;
+  left: -16px;
+  right: -16px;
+  height: 16px;
+  border-radius: 8px;
+  background: var(--rod-wood);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  z-index: 3;
+  will-change: transform;
+  transition: transform 1.55s cubic-bezier(0.2, 0.78, 0.28, 1);
+}
+
+.intro-rod::before,
+.intro-rod::after {
+  content: "";
+  position: absolute;
+  top: -2px;
+  width: 26px;
+  height: 20px;
+  border-radius: 4px;
+  background: var(--rod-cap);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.35), 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.intro-rod::before {
+  left: -10px;
+}
+
+.intro-rod::after {
+  right: -10px;
+}
+
+.intro-rod-top {
+  transform: translate3d(0, -10px, 0);
+}
+
+.intro-rod-bottom {
+  transform: translate3d(0, 10px, 0);
+}
+
+.scroll-intro.is-open .intro-rod-top {
+  transform: translate3d(0, -50vh, 0);
+}
+
+.scroll-intro.is-open .intro-rod-bottom {
+  transform: translate3d(0, 50vh, 0);
+}
+
+/* Center Vermilion Seal & Silk Tie (解封展开) */
+.intro-seal-wrap {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.55s ease, transform 0.65s cubic-bezier(0.22, 0.85, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.intro-ribbon {
+  position: absolute;
+  width: 140px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, var(--seal) 28%, var(--seal) 72%, transparent 100%);
+  opacity: 0.72;
+}
+
+.intro-seal {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 5px 4px 5px 4px;
+  background: var(--seal);
+  color: #f9f6f0;
+  font: 600 24px/1 'Noto Serif TC', 'Songti TC', 'STKaiti', 'KaiTi', serif;
+  box-shadow: 0 6px 20px rgba(155, 58, 50, 0.35), inset 0 0 0 2px rgba(249, 246, 240, 0.36);
+}
+
+.scroll-intro.is-unsealing .intro-seal-wrap {
+  opacity: 0;
+  transform: scale3d(1.16, 1.16, 1);
+}
+
+@media (max-width: 780px) {
+  .scroll-intro-stage {
+    width: 94vw;
+  }
+
+  .intro-paper {
+    border-inline-width: 5px;
+  }
+
+  .intro-rod {
+    left: -6px;
+    right: -6px;
+    height: 13px;
+  }
+
+  .intro-rod::before,
+  .intro-rod::after {
+    width: 18px;
+    height: 17px;
+  }
+}
+
 /* Traditional Mounted Chinese Scroll (装裱画卷) */
 .scroll-mount {
   position: relative;
@@ -665,9 +851,14 @@ nav > a:hover {
   isolation: isolate;
 }
 
-/* Sumi-e Feathered Ink-Wash Dab Button (黑墨晕染按键) */
+/* Sumi-e Airy Pale Ink-Wash Button (淡墨轻晕按键，悬停渐深) */
 .button-dark {
-  color: var(--ink-dab-text);
+  color: var(--ink);
+}
+
+.button-dark span[aria-hidden="true"] {
+  color: var(--seal);
+  transition: transform 0.25s ease, color 0.25s ease;
 }
 
 .button-dark::before {
@@ -677,29 +868,29 @@ nav > a:hover {
   z-index: -1;
   border-radius: 56% 44% 52% 48% / 44% 56% 44% 56%;
   background: radial-gradient(
-    ellipse 64% 62% at 50% 50%,
-    var(--ink-dab-core) 0%,
-    var(--ink-dab-core) 48%,
-    var(--ink-dab-mid) 72%,
-    var(--ink-dab-edge) 88%,
+    ellipse 66% 64% at 50% 50%,
+    var(--wash-hover) 0%,
+    var(--wash) 58%,
     transparent 100%
   );
   filter: blur(4px);
-  transition: transform 0.35s cubic-bezier(0.22, 0.85, 0.36, 1), background 0.3s ease, filter 0.3s ease;
+  transition: transform 0.35s cubic-bezier(0.22, 0.85, 0.36, 1), background 0.32s ease, filter 0.32s ease;
 }
 
 .button-dark:hover {
-  color: #faf7f2;
+  color: var(--seal);
+}
+
+.button-dark:hover span[aria-hidden="true"] {
+  transform: translate(2px, -2px);
 }
 
 .button-dark:hover::before {
-  transform: scale(1.07, 1.09);
+  transform: scale(1.08, 1.1);
   background: radial-gradient(
     ellipse 66% 64% at 50% 50%,
-    var(--seal) 0%,
-    var(--seal) 46%,
-    rgba(155, 58, 50, 0.58) 72%,
-    var(--seal-soft) 90%,
+    var(--seal-soft) 0%,
+    var(--wash-hover) 62%,
     transparent 100%
   );
   filter: blur(5px);
